@@ -1,0 +1,63 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 15px;
+}
+
+.header { text-align: center; margin-bottom: 30px; }
+.header__title { font-size: 1.8rem; color: #2c3e50; }
+.header__subtitle { color: #7f8c8d; }
+
+.vacancy-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 колонка на мобильных */
+    gap: 20px;
+}
+
+.vacancy {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.vacancy__header {
+    display: flex;
+    justify-content: space-between; /* Раздвигаем название и зарплату по краям */
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.vacancy__title { font-size: 1.2rem; color: #2980b9; }
+.vacancy__salary { font-weight: bold; color: #27ae60; }
+.vacancy__company { font-size: 0.9rem; color: #7f8c8d; margin-bottom: 10px; }
+.vacancy__desc { flex-grow: 1; margin-bottom: 15px; font-size: 0.95rem; }
+
+.vacancy__btn {
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.vacancy__btn:hover { background: #2980b9; }
+
+@media (min-width: 768px) {
+    .vacancy-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+    }
+}
+
+@media (min-width: 1024px) {
+    .vacancy-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    }
+}

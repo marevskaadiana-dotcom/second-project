@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет банка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+    <header class="dashboard__header header">
+        <div class="header__logo">Мой Банк</div>
+        <div class="header__user">Диана Д.</div>
+    </header>
+
+    <!-- Сайдбар со счетами -->
+    <aside class="dashboard__sidebar sidebar">
+        <h2 class="sidebar__title">Мои счета</h2>
+        <nav class="sidebar__nav">
+            <a href="#" class="sidebar__link sidebar__link--active">Зарплатный (**** 1234)</a>
+            <a href="#" class="sidebar__link">Накопительный (**** 5678)</a>
+            <a href="#" class="sidebar__link">Кредитная карта (**** 9012)</a>
+        </nav>
+    </aside>
+    <main class="dashboard__main main">
+        <h1 class="main__title">Последние операции</h1>
+        <div class="cards-grid">
+            <article class="operation-card">
+                <div class="operation-card__header">
+                    <span class="operation-card__type">Списание</span>
+                    <span class="operation-card__amount operation-card__amount--minus">- 1 500 ₽</span>
+                </div>
+                <p class="operation-card__desc">Покупка в магазине "Пятерочка"</p>
+                <p class="operation-card__date">Сегодня, 14:30</p>
+            </article>
+
+            <article class="operation-card">
+                <div class="operation-card__header">
+                    <span class="operation-card__type">Пополнение</span>
+                    <span class="operation-card__amount operation-card__amount--plus">+ 50 000 ₽</span>
+                </div>
+                <p class="operation-card__desc">Зарплата</p>
+                <p class="operation-card__date">Вчера, 10:00</p>
+            </article>
+            
+            <article class="operation-card">
+                <div class="operation-card__header">
+                    <span class="operation-card__type">Перевод</span>
+                    <span class="operation-card__amount operation-card__amount--minus">- 2 000 ₽</span>
+                </div>
+                <p class="operation-card__desc">Перевод Анне А.</p>
+                <p class="operation-card__date">12.05.2026</p>
+            </article>
+        </div>
+        <div class="chart">
+            <h2 class="chart__title">Расходы за месяц</h2>
+            <div class="chart__bars">
+                <div class="chart__bar" style="height: 40%;"></div>
+                <div class="chart__bar" style="height: 70%;"></div>
+                <div class="chart__bar" style="height: 30%;"></div>
+                <div class="chart__bar" style="height: 90%;"></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

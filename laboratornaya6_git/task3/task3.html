@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Читалка книг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="reader">
+    <header class="reader__header header">
+        <div class="header__logo">BookReader</div>
+        <button class="header__theme-btn" id="theme-toggle">Сменить тему</button>
+    </header>
+
+    <aside class="reader__left-panel left-panel">
+        <h2 class="left-panel__title">Оглавление</h2>
+        <ul class="left-panel__list">
+            <li class="left-panel__item left-panel__item--active">Глава 1. Начало</li>
+            <li class="left-panel__item">Глава 2. Путь</li>
+            <li class="left-panel__item">Глава 3. Испытание</li>
+        </ul>
+    </aside>
+
+    <main class="reader__content content">
+        <article class="content__article">
+            <h1 class="content__title">Глава 1. Начало</h1>
+            <p class="content__text">Это был обычный день. Солнце светило ярко, а птицы пели свои незатейливые песни. Никто не подозревал, что именно сегодня начнется великое приключение...</p>
+            <p class="content__text">Герой стоял на пороге своего дома, держа в руках старую карту. Он знал, что пути назад уже не будет.</p>
+        </article>
+    </main>
+
+    <aside class="reader__right-panel right-panel">
+        <h2 class="right-panel__title">Настройки</h2>
+        <div class="right-panel__setting">
+            <label class="right-panel__label">Шрифт:</label>
+            <select class="right-panel__select">
+                <option>Serif</option>
+                <option>Sans-serif</option>
+            </select>
+        </div>
+        <div class="right-panel__setting">
+            <label class="right-panel__label">Размер:</label>
+            <input type="range" min="14" max="24" class="right-panel__range">
+        </div>
+        <button class="right-panel__theme-btn">Светлая / Темная</button>
+    </aside>
+</body>
+</html>

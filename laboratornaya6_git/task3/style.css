@@ -1,0 +1,93 @@
+:root {
+    --bg-color: #f9f9f9;
+    --text-color: #333;
+    --panel-bg: #ffffff;
+    --border-color: #e0e0e0;
+    --accent-color: #3498db;
+    --font-reading: 'Georgia', serif;
+}
+
+body.dark-theme {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --panel-bg: #2d2d2d;
+    --border-color: #444;
+    --accent-color: #5dade2;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.3s, color 0.3s;
+}
+
+.reader {
+    display: grid;
+    min-height: 100vh;
+    /* На мобильных: шапка, контент, настройки. Оглавление скрыто */
+    grid-template-areas: 
+        "header"
+        "content"
+        "right";
+    /* Используем max-content для правой панели и 1fr для контента */
+    grid-template-columns: 1fr; 
+    grid-template-rows: 60px 1fr auto;
+}
+
+.reader__header { grid-area: header; background: var(--panel-bg); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+.reader__left-panel { grid-area: left; display: none; } /* Скрыто на мобильных */
+.reader__content { grid-area: content; padding: 20px; }
+.reader__right-panel { grid-area: right; background: var(--panel-bg); border-top: 1px solid var(--border-color); padding: 20px; }
+
+.content__title { font-family: var(--font-reading); font-size: clamp(1.5rem, 4vw, 2.5rem); margin-bottom: 20px; color: var(--accent-color); }
+.content__text { 
+    font-family: var(--font-reading); 
+    font-size: clamp(1rem, 2vw, 1.2rem); 
+    line-height: 1.8; 
+    margin-bottom: 15px; 
+    text-align: justify; 
+}
+
+.left-panel__list { list-style: none; }
+.left-panel__item { padding: 10px; cursor: pointer; border-bottom: 1px solid var(--border-color); }
+.left-panel__item--active { font-weight: bold; color: var(--accent-color); }
+
+.right-panel__title { font-size: 1.2rem; margin-bottom: 15px; }
+.right-panel__setting { margin-bottom: 15px; display: flex; flex-direction: column; gap: 5px; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.reader__content {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+@media (min-width: 768px) {
+    .reader {
+        grid-template-areas: 
+            "header header header"
+            "left content right";
+        /* min-content для левой панели, 1fr для контента, max-content для правой */
+        grid-template-columns: min-content 1fr max-content;
+        grid-template-rows: 60px 1fr;
+    }
+    
+    .reader__left-panel { 
+        display: block; 
+        background: var(--panel-bg);
+        border-right: 1px solid var(--border-color); 
+        padding: 20px; 
+        min-width: 200px; 
+    }
+    
+    .reader__right-panel { 
+        border-top: none; 
+        border-left: 1px solid var(--border-color); 
+        min-width: 250px;
+    }
+}

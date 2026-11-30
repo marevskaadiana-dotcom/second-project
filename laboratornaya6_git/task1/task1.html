@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии — Базовый уровень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <h1 class="header__title">Вакансии в IT</h1>
+        <p class="header__subtitle">Найдите работу мечты</p>
+    </header>
+
+    <main class="main">
+        <div class="vacancy-grid">
+            <!-- Карточка вакансии (БЭМ: блок vacancy) -->
+            <article class="vacancy">
+                <div class="vacancy__header">
+                    <h2 class="vacancy__title">Frontend-разработчик</h2>
+                    <span class="vacancy__salary">от 80 000 ₽</span>
+                </div>
+                <p class="vacancy__company">ООО "Веб-Студия"</p>
+                <p class="vacancy__desc">Требуется знание HTML, CSS, JS. Опыт от 1 года.</p>
+                <button class="vacancy__btn">Откликнуться</button>
+            </article>
+
+            <article class="vacancy">
+                <div class="vacancy__header">
+                    <h2 class="vacancy__title">Backend-разработчик (C++)</h2>
+                    <span class="vacancy__salary">от 120 000 ₽</span>
+                </div>
+                <p class="vacancy__company">АО "Софт-Системы"</p>
+                <p class="vacancy__desc">Разработка высоконагруженных систем. Знание STL, многопоточность.</p>
+                <button class="vacancy__btn">Откликнуться</button>
+            </article>
+
+            <article class="vacancy">
+                <div class="vacancy__header">
+                    <h2 class="vacancy__title">UX/UI Дизайнер</h2>
+                    <span class="vacancy__salary">от 70 000 ₽</span>
+                </div>
+                <p class="vacancy__company">Студия дизайна "Креатив"</p>
+                <p class="vacancy__desc">Опыт работы в Figma. Создание прототипов и дизайн-систем.</p>
+                <button class="vacancy__btn">Откликнуться</button>
+            </article>
+        </div>
+    </main>
+</body>
+</html>
